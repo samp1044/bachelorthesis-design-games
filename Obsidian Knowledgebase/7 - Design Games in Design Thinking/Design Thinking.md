@@ -231,39 +231,42 @@ Theoretical implications:
 The paper builds on theoretical structure by Arbnor and Bjerke. 3 Categories for dividing the theoretical structure are suggested: 
 - **Methodological approach**: influences how a practitioner understands a problem and what tools and techniques they select
 - **Ultimate presumptions or collective paradigm**: Presumptions are how individuals view situations, people, objects and how they see their own role in respect to them
-- **Situated actions**: Methodological approaches help researchers select relevant tools and techniques, and to draw appropriate conclusions from their use.
+- **Situated actions**: Methodological approaches help researchers select relevant tools and techniques, and to draw appropriate conclusions from their use. "Methodological approaches enable researchers to engage in situated actions"
 
 Many consultants and researches in the business community are ascribed to randomly select tools and techniques without considering methodological approach [p.6]
 
 Design thinking appeared around 2004 (early 2000s) [p.3]. Compared to designerly thinking, it has been criticized as lacking methodology [p.3]. Studies further showed that implementing _design thinking_ is hard [p.3]. 
 
 **Designerly thinking**
-_Designerly thinking_ is founded in design research. First defined as "creation of artefacts" (1969 Simon) efforts were made to establish a repeatable design methodology. Later **"wicked problems"** where defined as the core problems to concentrate on (1973 Rittel) [p.4]. Building on that **abductive reasoning** was introduced as problem solving method (Schön, Cross)[p.4]. 
+_Designerly thinking_ is founded in design research (understand design practice and establish itself as a discipline). First defined as "creation of artefacts" (1969 Simon) efforts were made to establish a repeatable design methodology. Later **"wicked problems"** where defined as the core problems to concentrate on (1973 Rittel) ("significantly different from solving rational problems") [p.4]. Building on that **abductive reasoning** was introduced as problem solving method and design comprehended as "reflective practice" (Schön, Cross)[p.4]. Also described as "approach based in practice to solve problems, make sense of things and develop new knowledge" (Buchanan 1992) [p.4]
 
 Paradigms of designerly thinking - 3 Key aspects: [p.8] 
 - **Wicked problems** as conception of reality. "Problems are understood as compelx, indeterminate and ill-defined" [p.8]. "They are characterized by incomplete, changing, contradictory and interdependent information, which is difficult to gather" [p.11]
-- **Abductive reasoning** as way of reasoning
-- **Contextual meaning making** as main value associated with _designerly thinking_ or "truth criterion". Primary goal is to create new artefacts that make sense in the context for which they are intended. Solution is measured based on the value it contributes to the context [p.11].
+- **Abductive reasoning** "form of reasoning associated with designery thinking. can be traced back to rittel 1973" [p.11]
+- **Contextual meaning making** as main value associated with _designerly thinking_ or "truth criterion". "Primary goal is to create new artefacts that make sense in the context for which they are intended. Solution is measured based on the value it contributes to the context" [p.11].
 
 Methodological approaches:
-- **Reflective practice** Allows utilize knowledge through "conversation with the situation" with shifts between "refection in action" and "reflection on action" [p.11]
-- **Co-development of problem and solution** Instead of linear problem statement -> solving, process is iterative suggesting and evaluation proposals, evolving a understanding of problem and solution [p.12]
-- **Framing**: During reflective practice: frame/reframing the design situation. Extend beyond context of the obvious. Discover if problem is a symptom of another problem "and eventually identify the core of both problem and solution" [p.12]
-- **Dialogue with the situation** Prototypes, models to capture tacit knowledge and transform them into testable proposals [p.12]. 
-- **Solution-led goal analysis** Focus on identifying the right solution instead of qualifying their goal [p.12]
-- **Modal shift** Designers rapidly shift attention between different tasks and types of activities [p.12].
+- **Reflective practice** Allows utilize tacit-knowledge through "conversation with the situation" with shifts between "refection in action" (while doing) and "reflection on action" (process reflection) [p.11]
+- **Co-development of problem and solution** Instead of linear problem solving (first trying to understand the problem, then solve it) -> process is iterative suggesting and evaluation proposals, evolving a understanding of problem and solution [p.12]
+- **Framing**: During reflective practice: frame/reframing the design situation. "Framing serves as working hypothesis or direction for the project, which is then tested. Reframing allows rephrasing of problem or situation, which is thereby extended beyond the obvious to determine if problem is actually a symptom of another problem, eventually identifying the core of both problem and solution" [p.12] 
+- **Dialogue with the situation** Prototypes, models to capture tacit knowledge and transform them into testable proposals. "Creating physical artefacts makes 'intuitive knowing in the midst of action' apparent (reflection in action)" [p.12]. 
+- **Solution-led goal analysis** Focus on identifying the right solution and ensure it is meaningful to both users and context, instead of qualifying their goal. "Involves searching for deeper understanding of user's aspirational values, as well as identifying a path towards the most desirable future" [p.12] 
+- **Modal shift** Designers rapidly shift attention between different tasks and types of activities. "Might focus on overall project and then on a detail, or might shift between analysis, synthesis and evaluation" [p.12].
 
-Tools and techniques: [p.13]
+Tools and techniques: [p.8] [p.13]
 - Some identified that can be divided into tools/techniques for **inquiring**, for **identifiying a direction (or framing)** and for **creating a solution**
+	- **Tools for inquiring**: Interviews, focus groups, oversvation, ethnography
+	- **Tools for identifying a direction**: Narratives of ideal futures, future scenarios, character space, analogy/metaphors
+	- **Tools for creating a solution**: combination/combinatorics, mutation, first principles, emergence
 
 **Design thinking**
-_Design thinking_ was introduced as a "label" for IDEO's methods [p.4]. Following literature continued to elaborate on the iterative cycle of "proposal generation, prediction, testing and generalizing" [p.4].
+_Design thinking_ was introduced as a "label" for exporting IDEO's methods [p.4]. Following literature continued to elaborate on the iterative cycle of "proposal generation, prediction, testing and generalizing" [p.4].
 
 Central paradigms
 similar to _designerly thinking_
 - **Wicked or ill-defined problems** Has been adopted from works of key authors in _designerly thinking_ [p.13]
 - **Abductive reasoning** Most commonly applied reasoning [p.13]
-- **Contextual meaning making** As truth criterion. Addition frequent use of _empathy_, _human-centered_, _co-creation_ and _participatory design_ describe design as "meaning-making activity" [p.13] Design is measured based on value it offers to the context for which it is intended [p.13]. 
+- **Contextual meaning making** As truth criterion. Addition frequent use of words _empathy_, _human-centered_, _co-creation_ and _participatory design_ describe design as "meaning-making activity" [p.13] Design is measured based on value it offers to the context for which it is intended [p.13]. 
 
 Methodological approach (and suggestions for actions)
 - **Explorative learning** identified as core approach. Many variations exists, typically exemplified by continuous steps of inspiration, ideation and implementation (brown 2008) [p.14]
