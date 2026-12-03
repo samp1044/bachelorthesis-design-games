@@ -246,6 +246,7 @@ Paradigms of designerly thinking - 3 Key aspects: [p.8]
 - **Contextual meaning making** as main value associated with _designerly thinking_ or "truth criterion". "Primary goal is to create new artefacts that make sense in the context for which they are intended. Solution is measured based on the value it contributes to the context" [p.11].
 
 Methodological approaches:
+"Are described as "handles" that help designers to adapt to different problem situations and to ensure that the actions taken are situated actions." [p.14]
 - **Reflective practice** Allows utilize tacit-knowledge through "conversation with the situation" with shifts between "refection in action" (while doing) and "reflection on action" (process reflection) [p.11]
 - **Co-development of problem and solution** Instead of linear problem solving (first trying to understand the problem, then solve it) -> process is iterative suggesting and evaluation proposals, evolving a understanding of problem and solution [p.12]
 - **Framing**: During reflective practice: frame/reframing the design situation. "Framing serves as working hypothesis or direction for the project, which is then tested. Reframing allows rephrasing of problem or situation, which is thereby extended beyond the obvious to determine if problem is actually a symptom of another problem, eventually identifying the core of both problem and solution" [p.12] 
