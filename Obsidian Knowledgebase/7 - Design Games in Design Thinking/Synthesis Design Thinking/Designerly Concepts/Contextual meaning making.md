@@ -1,0 +1,7 @@
+[[johansson-skoldbergDesignThinkingPresent2013a]]
+Designerly thinking as creation of meaning (Krippendorff, 2006)
+- "Defined design and designer's work as a matter of creating meaning (rather than artefacts as in Simons notion). For Simon artefact is at the core, while for Krippendorff the artefact becomes a medium for communicating these meanings (Meaning is at the core). Semantic roots distinquishes Krippendorff's approach to meaning-making from the practices roots of Lawson and Cross.
+
+[[nhuShortcomingsDesignThinking2019]]
+Paradigms of designerly thinking:
+- **Contextual meaning making** as main value associated with _designerly thinking_ or "truth criterion". "Primary goal is to create new artefacts that make sense in the context for which they are intended. Solution is measured based on the value it contributes to the context" [p.11].

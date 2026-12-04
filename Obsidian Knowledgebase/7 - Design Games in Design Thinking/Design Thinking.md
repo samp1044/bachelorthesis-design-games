@@ -255,8 +255,8 @@ Methodological approaches:
 - **Modal shift** Designers rapidly shift attention between different tasks and types of activities. "Might focus on overall project and then on a detail, or might shift between analysis, synthesis and evaluation" [p.12].
 
 Tools and techniques: [p.8] [p.13]
-- Some identified that can be divided into tools/techniques for **inquiring**, for **identifiying a direction (or framing)** and for **creating a solution**
-	- **Tools for inquiring**: Interviews, focus groups, oversvation, ethnography
+- Some identified that can be divided into tools/techniques for **inquiring**, for **identifying a direction (or framing)** and for **creating a solution**
+	- **Tools for inquiring**: Interviews, focus groups, observation, ethnography
 	- **Tools for identifying a direction**: Narratives of ideal futures, future scenarios, character space, analogy/metaphors
 	- **Tools for creating a solution**: combination/combinatorics, mutation, first principles, emergence
 

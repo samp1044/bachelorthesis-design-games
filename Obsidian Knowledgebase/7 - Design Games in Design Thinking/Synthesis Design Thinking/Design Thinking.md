@@ -3,7 +3,7 @@ Describes Design thinking as _"a discipline that uses the designer's sensibility
 
 Mentions [[brands]] that create breakthrough ideas by deeply understand customers and using design to innovate and build value [p.7]
 
-Mentions [[Wicked problems]] and that they have people at their heart. [[Design Thinking]] is an approach to find a human-centered, creative, iterative and practical idea for solutions [p.10]
+Mentions [[7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Capabilities/Wicked Problems]] and that they have people at their heart. [[Design Thinking]] is an approach to find a human-centered, creative, iterative and practical idea for solutions [p.10]
 
 [[brownDesignThinkingSocial2010]]
 "_Design thinking_ (...) adresses the needs of the people who will consume a product or service and the infrastructure that enables it".

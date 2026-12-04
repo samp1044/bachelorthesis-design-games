@@ -38,4 +38,4 @@ _Planner has no right to be wrong_ Solutions cannot easily be refuted later like
 
 ---
 **Verknüpfte Konzepte:**
-* [[Wicked Problems]]
+* [[7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Capabilities/Wicked Problems]]

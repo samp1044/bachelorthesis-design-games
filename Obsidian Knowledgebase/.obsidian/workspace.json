@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Papers/dorstCoreDesignThinking2011a.md",
+                "file": "7 - Design Games in Design Thinking/Design Thinking.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "dorstCoreDesignThinking2011a"
+              "title": "Design Thinking"
             }
           },
           {
@@ -36,6 +36,41 @@
             }
           }
         ]
+      },
+      {
+        "id": "970b287096ab6f0a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "640f70939f9a960c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Concepts/Reflective practice.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Reflective practice"
+            }
+          },
+          {
+            "id": "3a33a91ddb8e2625",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Concepts/Framing.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Framing"
+            }
+          }
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -97,8 +132,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 336.5,
-    "collapsed": true
+    "width": 336.5
   },
   "right": {
     "id": "127b4dce344643dc",
@@ -203,11 +237,23 @@
       "bases:Create new base": false
     }
   },
-  "active": "ab4911348546a60c",
+  "active": "3a33a91ddb8e2625",
   "lastOpenFiles": [
-    "Papers/dorstCreativityDesignProcess2001.md",
-    "Papers/dorstCoreDesignThinking2011a.md",
+    "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Concepts/Co-Evolution of Problem and Solution.md",
+    "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Concepts/Contextual meaning making.md",
     "7 - Design Games in Design Thinking/Design Thinking.md",
+    "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Concepts/Abduction.md",
+    "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Concepts/Framing.md",
+    "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Concepts/Wicked Problems.md",
+    "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Concepts/Reflective practice.md",
+    "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Concepts/Dialogue with the situation.md",
+    "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Concepts/Modal shift.md",
+    "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Concepts/Solution-led goal analysis.md",
+    "Papers/schonReflectivePractitionerHow2009.md",
+    "Papers/dorstCoreDesignThinking2011a.md",
+    "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Concepts",
+    "7 - Design Games in Design Thinking/Synthesis Design Thinking/Untitled.md",
+    "Papers/dorstCreativityDesignProcess2001.md",
     "7 - Design Games in Design Thinking/Synthesis Design Thinking/Design Thinking Models per Phase/3 Generate Ideas multidisciplinary.md",
     "Papers/stempfleThinkingDesignTeams2002.md",
     "Papers/lawsonHowDesignersThink2005.md",
@@ -220,17 +266,6 @@
     "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Capabilities/Contextual meaning making activity.md",
     "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Capabilities/Blending rationality and intuition.md",
     "7 - Design Games in Design Thinking/Synthesis Design Thinking/Design Thinking Models per Phase/1 Explore and empathize with the Problem, the Context and the people.md",
-    "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Capabilities/User centeredness and empathy.md",
-    "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Capabilities/Tolerance of ambiguity and failure.md",
-    "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Capabilities/Wicked Problems.md",
-    "7 - Design Games in Design Thinking/Synthesis Design Thinking/Design Thinking Models per Phase/2 Synthesize and re-frame Redefine the problem.md",
-    "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Capabilities/Interdisciplinary collaboration.md",
-    "7 - Design Games in Design Thinking/Synthesis Design Thinking/Design Thinking Models per Phase/4  Iterative Prototyping and Testing.md",
-    "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Capabilities/Placements or Framing - coevolution of problem and solution.md",
-    "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Capabilities/Ability to visualize.md",
-    "7 - Design Games in Design Thinking/Synthesis Design Thinking/Design Thinking Process.md",
-    "7 - Design Games in Design Thinking/Synthesis Design Thinking/Design Thinking.md",
-    "7 - Design Games in Design Thinking/Synthesis Design Thinking/Design Thinking Models per Phase/5 Transfer, Storytelling, and Implementation.md",
     "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Capabilities",
     "7 - Design Games in Design Thinking/Synthesis Design Thinking/Design Thinking Models per Phase",
     "7 - Design Games in Design Thinking/Synthesis Design Thinking",

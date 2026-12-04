@@ -1,5 +1,5 @@
 [[buchananWickedProblemsDesign2026]]
-[[Wicked problems]]
+[[7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Capabilities/Wicked Problems]]
 
 [[kimbellRethinkingDesignThinking2011]]
 Research originates in the 1960s and focused on how designers design [p.6]. It gradually shifted into investigations to understand the practices by which designers went about designing [p.6]
