@@ -222,3 +222,507 @@ When writing the section that introduces your synthesized process, follow this 3
 Would you like help drafting a **concise opening paragraph** that weaves Nhu (2019) and Micheli et al. (2019) together to introduce your process table, or are you ready to move on to selecting **specific design games** for your analysis?
 
 https://www.google.com/search?q=for+my+bachelors+thesis+i+want+to+investigate+how+design+games+fit+into+the+greater+design+thinking+process+and+where+there+might+be+potential+for+utilizing+a+design+game.+%0D%0A%0D%0Anow+after+some+research+I+have+identified+that+there+are+two+readings+to+design+thinking+-+the+academic+research+from+the+60s%2C+now+often+named+designerly+thinking+and+the+management+discourse+starting+in+late+2000s.+The+management+discourse+always+presents+a+process+and+names+some+steps+to+be+followed+iteratively.+few+of+them+name+sources+and+all+name+a+slightly+different+process.+I+can+synthesize+this+to+one+process.+The+academic+research+never+mentions+a+process%2C+the+research+different+things+like+reflection+of+being+a+designer%2C+wicked+problems%2C+framing+of+a+problem+and+so+forth.+Most+of+these+papers+are+very+diverse+and+most+highly+cited+ones+focus+on+comparing+the+two+sides+of+design+thinking+or+mentioning+the+history+of+academic+design+thinking+research.+%0D%0A%0D%0AI+struggle+a+little+to+find+a+strategy+to+combine+those+two+topics+now.+While+I+can+synthesize+a+common+process+of+mangerial+discouse%2C+most+of+these+methods+are+not+fleshed+out+but+mere+headlines.+So+I+can+only+guess+where+design+games+might+fit+and+what+qualitites+they+may+have+here.+Then+I+struggle+to+find+connection+to+the+designerly+thinking+research.+many+other+literature+reviews+seem+to+struggle+so+too.+So+I+do+not+see+how+I+even+start+to+synthesize+something+I+can+combine+with+design+games+out+of+the+academic+side+of+designerly+thinking.+How+to+approach+this%3F&sxsrf=AKL5yDig5JdDFrPy8aRUcakhvB09XDaeqQ%3A1794343550749&uact=5&aep=107&cs=0&mstk=AUtExfD-NDsOHPSCjCfmss8KXMn-17sJ4tAY5rRxwhLOIFcai9-eXNgGkIdrDIGpeYDFnIxQDyUIMSpd099SgGstY1EgkXdDqLOe2PSgmE-KlM8KHSB7KLdTxrZNDMBrhNk3p8FeyvpN0UdL2uW5rJ-OEpLuCDtNsmTZzGA&csuir=1&mtid=CqH0aqyhC5apxc8PuKrICA&udm=50
+
+
+---
+
+ChatGPT Request
+
+```
+I have identified the following designerly concepts that i would like to map to synthesised phase models from design thinking: 
+
+abduction
+co-evolution of problem and solution
+contextual meaning making
+dialogue with the situation
+framing
+modal shift
+reflective practice
+solution-led goal analysis
+wicked problems
+
+is this a sound list of designerly capabilities? are there some double? are there some unfitting ones? 
+I want to map the to the synthesised design thinking steps of
+ explore and empathize
+ synthesize and re-frame
+ generate ideas multidisciplinary
+ iterative prototyping and testing
+
+as a methododological background / academic background to these steps, but ultimately to connect design thinking steps with design games. I want to go the route over designerly concepts and connect them to identified design game mechanics
+```
+
+Yes. I think this is a very promising methodological direction, particularly because you are trying to establish a theoretical connection between design thinking, designerly ways of knowing and acting, and the mechanics of design games.
+
+I would, however, make one important conceptual adjustment:
+
+I would not treat all nine concepts as equivalent designerly capabilities. They represent different kinds of theoretical constructs:
+
+- Cognitive capabilities (e.g. abduction).
+    
+- Ways of working and reasoning (e.g. reflective practice).
+    
+- Problem-solving processes (e.g. co-evolution of problem and solution).
+    
+- Characteristics of design problems (e.g. wicked problems).
+    
+- Specific design activities or operations (e.g. framing, modal shift).
+    
+
+This distinction matters because your eventual goal is to connect them to design game mechanics. You want concepts that explain what designers need to be able to do, and subsequently identify what game mechanics can enable, stimulate or support those capabilities.
+
+I would therefore retain most of your concepts, but refine the terminology, distinguish overlapping concepts, and potentially introduce a few missing ones.
+
+## 1. Assessing your nine designerly concepts
+
+Here is how I would assess your initial list.
+
+|Concept|Assessment|Reasoning|
+|---|---|---|
+|Abduction|Keep|A fundamental mode of design reasoning: generating plausible explanations and solution possibilities beyond what is already known.|
+|Co-evolution of problem and solution|Keep|A central characteristic of design reasoning, describing the iterative development of problems and solutions in relation to one another.|
+|Contextual meaning making|Keep, refine|Important for understanding how meaning emerges from social, cultural and situational contexts.|
+|Dialogue with the situation|Keep, but reconsider|A valuable concept describing how designers respond to consequences and surprises arising from their interventions.|
+|Framing|Keep|Fundamental to defining, interpreting and redefining what the design problem actually is.|
+|Modal shift|Reconsider terminology|Potentially valuable, but ambiguous without a clear definition.|
+|Reflective practice|Keep|Important for learning through action, reflection and reassessment.|
+|Solution-led goal analysis|Keep, refine|Captures how possible solutions can inform the identification of goals and requirements.|
+|Wicked problems|Reposition|This describes a characteristic of design problems rather than a designerly capability.|
+
+Let's look at the overlaps and distinctions more closely.
+
+### A. Concepts that overlap but should not necessarily be merged
+
+1. Framing and co-evolution of problem and solution
+
+These are closely related, but not identical.
+
+- Framing concerns how a designer establishes a particular interpretation of a problem.
+    
+- Co-evolution describes how the understanding of the problem changes through engagement with potential solutions.
+    
+
+Framing is therefore an important operation within the broader co-evolutionary process.
+
+I would retain both, as they have different implications for design game mechanics. A game might, for example, enable participants to reframe a challenge, while another mechanic might enable them to develop problem interpretations and possible solutions simultaneously.
+
+2. Dialogue with the situation and reflective practice
+
+These are also closely related.
+
+Donald Schön's concept of reflection-in-action is particularly relevant here.
+
+- Dialogue with the situation describes the interaction between the designer and the emerging situation.
+    
+- Reflective practice describes the broader process of reflecting on one's actions, assumptions and experiences.
+    
+
+I would retain both, but distinguish them:
+
+- Dialogue with the situation = responding to feedback, ambiguity and unexpected consequences.
+    
+- Reflective practice = examining and learning from one's own design actions and decisions.
+    
+
+3. Abduction and solution-led goal analysis
+
+These are related but represent different aspects of design reasoning.
+
+- Abduction is the generation of plausible possibilities or hypotheses.
+    
+- Solution-led goal analysis describes how possible solutions can reveal previously unrecognised goals, needs or requirements.
+    
+
+The latter can be understood as one way in which abductive reasoning manifests itself in design.
+
+I would retain solution-led goal analysis if it is important to your theoretical framework, but define it carefully and establish its relationship to abduction.
+
+### B. The concepts that need reconsideration
+
+4. Wicked problems
+
+I would remove this from the list of capabilities.
+
+Following Rittel and Webber, wickedness describes the nature of certain problems: they are ambiguous, interconnected, difficult to delimit and resistant to definitive solutions.
+
+It is an important theoretical foundation for design thinking, but it is not something a designer does.
+
+Instead, I would use wicked problems as a contextual or epistemological foundation for explaining why designerly capabilities are necessary.
+
+5. Modal shift
+
+This is the concept I would question most strongly.
+
+What exactly do you mean by modal shift?
+
+If you mean the ability to move between different modes of representation and expression (e.g. verbal, visual, spatial, material and performative), I would consider renaming it:
+
+- Multimodal reasoning
+    
+- Representational flexibility
+    
+- Mode switching
+    
+
+This would be particularly relevant to design games because game mechanics often require participants to move between verbal discussion, visual representations, physical objects, storytelling and spatial arrangements.
+
+However, I would establish a clear theoretical basis for this concept before including it.
+
+## 2. An important finding: your list has a strong theoretical basis
+
+There is a particularly relevant publication that I would recommend investigating:
+
+Laursen and Haase (2019), The Shortcomings of Design Thinking when Compared to Designerly Thinking.
+
+The authors synthesise design literature and identify six methodological approaches associated with designerly thinking:
+
+1. Reflective practice
+    
+2. Co-development of problem and solution
+    
+3. Framing
+    
+4. Dialogue with the situation
+    
+5. Solution-led goal analysis
+    
+6. Modal shift
+    
+
+This is strikingly close to six of your nine concepts. In fact, it suggests that your list is not arbitrary: you have identified a set of established approaches and supplemented them with other theoretical concepts.
+
+greatquestion.com.au
+
+I would use this publication as one of your central theoretical starting points.
+
+There is also an important distinction in the literature between designerly ways of knowing and designerly thinking. The former is broader and includes cognitive and epistemological characteristics, whereas the latter can refer more specifically to how designers approach and work through problems.
+
+For example, the literature on designerly ways of knowing also identifies:
+
+- Abductive reasoning
+    
+- Contextualised thinking
+    
+- Divergent and convergent thinking
+    
+- Reflection-in-action
+    
+- Framing
+    
+- Wicked problems
+    
+- Prototyping from abstract to concrete
+    
+
+An important qualification is that these concepts are interdependent rather than isolated capabilities.
+
+academia.edu
+
++1
+
+This gives you a good theoretical justification for combining the two perspectives.
+
+## 3. My recommended refined list
+
+I would suggest working with the following eight designerly capabilities or approaches:
+
+|Proposed category|Designerly concept|What it means in practice|
+|---|---|---|
+|Reasoning|Abductive reasoning|Imagining plausible explanations, possibilities and solutions.|
+|Understanding|Contextualised meaning-making|Interpreting situations, experiences and relationships within their context.|
+|Problem construction|Framing and reframing|Constructing, questioning and changing interpretations of a problem.|
+|Problem construction|Co-evolution of problem and solution|Developing an understanding of the problem alongside possible responses.|
+|Interaction|Dialogue with the situation|Responding to feedback, surprises and consequences of design actions.|
+|Reflection|Reflective practice|Reflecting on assumptions, actions and decisions during and after designing.|
+|Exploration|Multimodal reasoning|Moving between verbal, visual, spatial, material and other modes of representation.|
+|Goal orientation|Solution-led goal analysis|Using possible solutions to discover, refine and reconsider goals.|
+
+I have deliberately changed modal shift to multimodal reasoning, pending confirmation that this matches your intended meaning.
+
+I would keep wicked problems as an overarching characteristic of the problem environment, rather than one of the eight capabilities.
+
+I would also consider adding divergent and convergent thinking. This is especially relevant to your later connection with design game mechanics:
+
+- Divergent thinking: generating multiple perspectives, possibilities and ideas.
+    
+- Convergent thinking: evaluating, selecting, prioritising and developing ideas.
+    
+
+These are particularly useful because they can be translated into quite tangible game mechanics.
+
+One additional distinction: I would not claim that these eight are eight independent abilities that can be assessed separately. They are better described as interrelated designerly capabilities and methodological approaches.
+
+## 4. Mapping the concepts to your four design thinking phases
+
+Your four phases provide a good higher-level structure:
+
+1. Explore and empathize
+    
+2. Synthesize and re-frame
+    
+3. Generate ideas multidisciplinary
+    
+4. Iterative prototyping and testing
+    
+
+I would not force each designerly concept into exactly one phase. Several should span multiple phases, because that is precisely what makes them designerly.
+
+Here is my proposed mapping.
+
+|Designerly concept|Explore and empathize|Synthesize and re-frame|Generate ideas|Prototype and test|
+|---|---|---|---|---|
+|Abductive reasoning|●|●|●|●|
+|Contextualised meaning-making|●|●||●|
+|Framing and reframing|●|●|●|●|
+|Co-evolution of problem and solution||●|●|●|
+|Dialogue with the situation|||●|●|
+|Reflective practice|●|●|●|●|
+|Multimodal reasoning|●|●|●|●|
+|Solution-led goal analysis||●|●|●|
+|Divergent and convergent thinking|●|●|●|●|
+
+The dots indicate relevance, not necessarily equal importance.
+
+### The primary relationship between phases and capabilities
+
+For methodological clarity, I would additionally identify where each concept has its primary emphasis.
+
+Phase 1
+
+Explore and empathize
+
+- Contextualised meaning-making
+    
+- Abductive reasoning
+    
+- Reflective practice
+    
+- Multimodal reasoning
+    
+
+Underlying designerly activity: Making sense of an unfamiliar situation, exploring different perspectives, recognising patterns and developing an initial understanding.
+
+Phase 2
+
+Synthesize and re-frame
+
+- Framing and reframing
+    
+- Co-evolution of problem and solution
+    
+- Solution-led goal analysis
+    
+- Abductive reasoning
+    
+
+Underlying designerly activity: Constructing interpretations, challenging assumptions, identifying relationships and developing alternative problem definitions.
+
+Phase 3
+
+Generate ideas multidisciplinary
+
+- Abductive reasoning
+    
+- Divergent and convergent thinking
+    
+- Multimodal reasoning
+    
+- Co-evolution of problem and solution
+    
+- Solution-led goal analysis
+    
+
+Underlying designerly activity: Exploring possibilities, combining different knowledge perspectives, generating concepts and imagining alternative futures.
+
+Phase 4
+
+Iterative prototyping and testing
+
+- Dialogue with the situation
+    
+- Reflective practice
+    
+- Co-evolution of problem and solution
+    
+- Abductive reasoning
+    
+- Multimodal reasoning
+    
+
+Underlying designerly activity: Externalising ideas, experimenting, observing consequences, learning through feedback and revising solutions and problem interpretations.
+
+There is a theoretical reason for this non-linear mapping.
+
+Schön's reflective practice, for example, is not confined to prototyping. It can happen throughout the design process. Similarly, abductive reasoning is not exclusively an idea-generation activity; it also helps designers make sense of situations and construct new problem frames.
+
+Dorst's work is particularly useful here. He describes framing and abduction as central to dealing with open and complex problems. The co-evolution of problem and solution is also a fundamental feature of creative design.
+
+doi.org
+
++2
+
+## 5. The connection to design games: this is where I see the real potential
+
+I would actually suggest that you develop your methodology around the following chain:
+
+Design thinking phases
+
+The overall process structure
+
+Explore → Synthesize → Generate → Prototype
+
+Designerly capabilities
+
+The cognitive and methodological processes that take place
+
+Abduction · Framing · Reflection · Meaning-making · etc.
+
+Design game mechanics
+
+The mechanisms through which these capabilities are stimulated or supported
+
+E.g. perspective-taking, card association, role-playing, constraint introduction, prototyping
+
+Design game activities and outcomes
+
+What participants actually do and produce
+
+Shared understanding, alternative frames, concepts, prototypes, insights
+
+This distinction is important because you are essentially developing a theoretical explanation for why particular design game mechanics are appropriate for particular design thinking activities.
+
+For example:
+
+|Designerly capability|Possible design game mechanics|Intended contribution|
+|---|---|---|
+|Contextualised meaning-making|Persona cards, context cards, scenario exploration|Understanding different situations and perspectives|
+|Abductive reasoning|Association cards, random stimuli, combination tasks|Generating unexpected possibilities|
+|Framing and reframing|Challenge cards, perspective shifts, problem-definition exercises|Questioning and changing problem interpretations|
+|Co-evolution of problem and solution|Iterative concept building, concept combination|Developing problems and solutions together|
+|Dialogue with the situation|Feedback rounds, consequence cards, scenario simulation|Responding to emerging situations|
+|Reflective practice|Reflection rounds, learning logs, retrospective discussions|Making assumptions and learning explicit|
+|Multimodal reasoning|Drawing, building, storytelling, spatial arrangement|Moving between different modes of expression|
+|Solution-led goal analysis|Concept evaluation, value mapping, goal cards|Discovering and refining goals through possible solutions|
+|Divergent and convergent thinking|Brainwriting, idea generation rounds, voting, prioritisation|Expanding and narrowing the solution space|
+
+These are initial associations rather than established one-to-one relationships. A single mechanic can support several capabilities, and a capability can be supported by several mechanics.
+
+That is actually an advantage for your research: you can investigate the relationships rather than assume them.
+
+## 6. One thing I would add: multidisciplinary collaboration is not itself a designerly capability
+
+Your third phase is called Generate ideas multidisciplinary. I would distinguish two things here:
+
+- Multidisciplinary collaboration: An organisational or social condition of the design process.
+    
+- Integrative thinking: A designerly capability that enables participants to combine different knowledge, perspectives and disciplines.
+    
+
+I would consider adding integrative thinking to your framework, particularly if your design games are intended to facilitate collaboration between people with different professional backgrounds.
+
+Potential game mechanics include:
+
+- Role allocation and role-playing.
+    
+- Knowledge exchange rounds.
+    
+- Perspective-switching exercises.
+    
+- Collaborative concept construction.
+    
+- Combining contributions from different participants.
+    
+
+This is also supported by research on designerly thinking, which emphasises multidisciplinary teams and stakeholder participation.
+
+doi.org
+
+## 7. How I would structure the academic foundation
+
+I would organise your theoretical background into three layers rather than presenting a long list of concepts without hierarchy.
+
+|Theoretical layer|What it establishes|Relevant literature|
+|---|---|---|
+|Nature of design problems|Why design requires approaches beyond conventional problem-solving|Rittel & Webber; Buchanan|
+|Designerly ways of knowing and thinking|What distinguishes designerly reasoning and practice|Cross; Lawson; Schön; Dorst|
+|Design thinking methodology|How these principles are translated into an iterative process|Brown; IDEO; design thinking process models|
+
+Some particularly relevant publications:
+
+1. Cross (2001): Designerly Ways of Knowing: Design Discipline Versus Design Science. A foundational text for understanding designerly knowledge.
+    
+2. Schön (1983): The Reflective Practitioner. Essential for reflective practice and dialogue with the situation.
+    
+3. Dorst and Cross (2001): Creativity in the Design Process: Co-evolution of Problem–Solution. Directly relevant to your co-evolution concept.
+    
+4. Dorst (2011): The Core of 'Design Thinking' and Its Application. Particularly useful for abduction and framing.
+    
+5. Laursen and Haase (2019): The Shortcomings of Design Thinking when Compared to Designerly Thinking. Especially relevant to your initial six methodological approaches.
+    
+6. Rittel and Webber (1973): Dilemmas in a General Theory of Planning. The theoretical foundation for wicked problems.
+    
+
+greatquestion.com.au
+
++3
+
+## 8. My final recommendation: formulate this as a framework for translating designerly capabilities into game mechanics
+
+I think this is the most interesting contribution you could make.
+
+Rather than simply mapping design games to design thinking phases, you are proposing an intermediate theoretical layer:
+
+Design games can be designed to stimulate specific designerly capabilities, which in turn support the activities and objectives of different design thinking phases.
+
+This gives you a much stronger theoretical argument than simply saying that a particular game mechanic is suitable for ideation or prototyping.
+
+I would formulate your research logic as follows:
+
+Proposed conceptual framework
+
+LEVEL 1 · PROCESS
+
+Four design thinking phases
+
+Explore and empathize
+
+Synthesize and re-frame
+
+Generate ideas multidisciplinary
+
+Iterative prototyping and testing
+
+LEVEL 2 · THEORETICAL FOUNDATION
+
+Designerly capabilities and approaches
+
+Abduction · Contextualised meaning-making · Framing · Co-evolution · Dialogue with the situation · Reflective practice · Multimodal reasoning · Solution-led goal analysis · Divergent/convergent thinking · Integrative thinking
+
+LEVEL 3 · DESIGN INTERVENTION
+
+Design game mechanics
+
+Rules · Roles · Resources · Constraints · Chance · Interaction · Representation · Feedback · Iteration
+
+LEVEL 4 · EFFECT
+
+Supported design activities and outcomes
+
+Understanding contexts · Reframing problems · Combining perspectives · Generating concepts · Experimenting · Learning through feedback
+
+One methodological consideration: distinguish between a game mechanic's intended capability and its demonstrated effect. For instance, introducing random stimulus cards might be intended to support abductive reasoning, but whether participants actually engage in abductive reasoning needs to be examined.
+
+That distinction could become important if you later evaluate the framework empirically.
+
+### The central research question I would pursue
+
+Something along these lines:
+
+How can design game mechanics be mapped to and designed around designerly capabilities to support the activities of different phases of the design thinking process?
+
+Or, slightly more academically:
+
+How can designerly ways of knowing and acting provide a theoretical foundation for identifying and mapping design game mechanics to design thinking activities?
+
+My strongest recommendation: Use Laursen and Haase's six methodological approaches as your starting point, supplement them with abductive reasoning and contextualised thinking, and treat wicked problems as the overarching problem context. Add divergent/convergent and integrative thinking if they are relevant to the mechanics you intend to investigate.
+
+This gives you a coherent theoretical foundation without creating an unnecessarily large collection of overlapping concepts.
