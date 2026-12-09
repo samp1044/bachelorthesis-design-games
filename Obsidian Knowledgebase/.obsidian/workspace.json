@@ -13,67 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Concepts/Framing.md",
+                "file": "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Concepts/Wicked Problems.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Framing"
-            }
-          }
-        ]
-      },
-      {
-        "id": "19d353abe7f4705d",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "bf65084124d4db58",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Papers/dorstCoreDesignThinking2011a.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "dorstCoreDesignThinking2011a"
-            }
-          },
-          {
-            "id": "dfaf92b2b689be47",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "7 - Design Games in Design Thinking/Synthesis Design Thinking/AI Note on how to approach this.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "AI Note on how to approach this"
-            }
-          }
-        ],
-        "currentTab": 1
-      },
-      {
-        "id": "cd834d7a710a9546",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "1584a96da82713c2",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Concepts/Abduction.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Abduction"
+              "title": "Wicked Problems"
             }
           }
         ]
@@ -243,29 +188,29 @@
       "bases:Create new base": false
     }
   },
-  "active": "dfaf92b2b689be47",
+  "active": "93ce6e451a989367",
   "lastOpenFiles": [
-    "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Concepts/Abduction.md",
-    "Papers/kolkoAbductiveThinkingSensemaking2010.md",
+    "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Concepts/Solution-led goal analysis.md",
+    "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Concepts/Reflective practice.md",
+    "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Concepts/Modal shift.md",
     "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Concepts/Framing.md",
+    "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Concepts/Dialogue with the situation.md",
+    "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Concepts/Contextual meaning making.md",
+    "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Concepts/Co-Evolution of Problem and Solution.md",
+    "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Concepts/Abduction.md",
+    "7 - Design Games in Design Thinking/Design Thinking.md",
     "Papers/dorstCoreDesignThinking2011a.md",
+    "7 - Design Games in Design Thinking/Synthesis Design Thinking/AI Note on how to approach this.md",
+    "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Concepts/Wicked Problems.md",
+    "Papers/kolkoAbductiveThinkingSensemaking2010.md",
     "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Capabilities/Abductive Thinking.md",
     "Papers/dorstCreativityDesignProcess2001.md",
-    "7 - Design Games in Design Thinking/Design Thinking.md",
-    "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Concepts/Co-Evolution of Problem and Solution.md",
-    "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Concepts/Contextual meaning making.md",
-    "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Concepts/Wicked Problems.md",
-    "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Concepts/Reflective practice.md",
-    "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Concepts/Dialogue with the situation.md",
-    "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Concepts/Modal shift.md",
-    "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Concepts/Solution-led goal analysis.md",
     "Papers/schonReflectivePractitionerHow2009.md",
     "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Concepts",
     "7 - Design Games in Design Thinking/Synthesis Design Thinking/Untitled.md",
     "7 - Design Games in Design Thinking/Synthesis Design Thinking/Design Thinking Models per Phase/3 Generate Ideas multidisciplinary.md",
     "Papers/stempfleThinkingDesignTeams2002.md",
     "Papers/lawsonHowDesignersThink2005.md",
-    "7 - Design Games in Design Thinking/Synthesis Design Thinking/AI Note on how to approach this.md",
     "7 - Design Games in Design Thinking/Untitled.md",
     "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Thinking Process.md",
     "7 - Design Games in Design Thinking/Synthesis Design Thinking/Designerly Capabilities/KI Review.md",

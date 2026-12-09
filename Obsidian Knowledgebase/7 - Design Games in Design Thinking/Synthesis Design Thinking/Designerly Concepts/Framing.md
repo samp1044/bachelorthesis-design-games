@@ -27,3 +27,12 @@ The term of **frame** appears in _design_. Within the frame design activity is u
 Problems well suited for design thinking are those which frames with useful solutions need to be evolved in some way for a solution to become apparent. _Wicked problems_ are an example of this [p.4]. 
 
 In design schools students are taught how to think about the user and context about the design. This guides denote strategies that implicitly change the frame in a direction that is useful for moving towards a solution [p.5]. Many activities in _design thinking_ are oriented at "expanding the frame of understanding surrounding the problem" [p.8]. Design patterns might be used by the designer to do so [p.11]. 
+
+---
+For me this fits most into
+-> [[2 Synthesize and re-frame Redefine the problem]]
+Thats the most likely step in which information about problem and context gathered is used to identify the core paradox and look at the problem from peripheral themes to develop new framings.
+
+It could also play parts in
+[[1 Explore and empathize with the Problem, the Context and the people]] for looking at a problem through a frame, or theme
+and maybe [[4  Iterative Prototyping and Testing]] for testing the hypothesis created by having the thing + frame applied and tested if it creates the aspired value.

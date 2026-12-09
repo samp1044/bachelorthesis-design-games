@@ -6,3 +6,9 @@ Theoretical implications:
 Methodological approaches:
 "Are described as "handles" that help designers to adapt to different problem situations and to ensure that the actions taken are situated actions." [p.14]
 - **Dialogue with the situation** Prototypes, models to capture tacit knowledge and transform them into testable proposals. "Creating physical artefacts makes 'intuitive knowing in the midst of action' apparent ([[reflection in action]])" [p.12]. 
+
+---
+I'd see that mostly in
+- [[4  Iterative Prototyping and Testing]]
+could also be in
+- [[2 Synthesize and re-frame Redefine the problem]]

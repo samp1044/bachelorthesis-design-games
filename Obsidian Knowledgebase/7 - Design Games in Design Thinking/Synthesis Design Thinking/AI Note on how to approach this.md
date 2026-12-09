@@ -226,7 +226,7 @@ https://www.google.com/search?q=for+my+bachelors+thesis+i+want+to+investigate+ho
 
 ---
 
-ChatGPT Request
+### ChatGPT Request
 
 ```
 I have identified the following designerly concepts that i would like to map to synthesised phase models from design thinking: 
@@ -276,17 +276,17 @@ I would therefore retain most of your concepts, but refine the terminology, dist
 
 Here is how I would assess your initial list.
 
-|Concept|Assessment|Reasoning|
-|---|---|---|
-|Abduction|Keep|A fundamental mode of design reasoning: generating plausible explanations and solution possibilities beyond what is already known.|
-|Co-evolution of problem and solution|Keep|A central characteristic of design reasoning, describing the iterative development of problems and solutions in relation to one another.|
-|Contextual meaning making|Keep, refine|Important for understanding how meaning emerges from social, cultural and situational contexts.|
-|Dialogue with the situation|Keep, but reconsider|A valuable concept describing how designers respond to consequences and surprises arising from their interventions.|
-|Framing|Keep|Fundamental to defining, interpreting and redefining what the design problem actually is.|
-|Modal shift|Reconsider terminology|Potentially valuable, but ambiguous without a clear definition.|
-|Reflective practice|Keep|Important for learning through action, reflection and reassessment.|
-|Solution-led goal analysis|Keep, refine|Captures how possible solutions can inform the identification of goals and requirements.|
-|Wicked problems|Reposition|This describes a characteristic of design problems rather than a designerly capability.|
+| Concept                              | Assessment             | Reasoning                                                                                                                                |
+| ------------------------------------ | ---------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| Abduction                            | Keep                   | A fundamental mode of design reasoning: generating plausible explanations and solution possibilities beyond what is already known.       |
+| Co-evolution of problem and solution | Keep                   | A central characteristic of design reasoning, describing the iterative development of problems and solutions in relation to one another. |
+| Contextual meaning making            | Keep, refine           | Important for understanding how meaning emerges from social, cultural and situational contexts.                                          |
+| Dialogue with the situation          | Keep, but reconsider   | A valuable concept describing how designers respond to consequences and surprises arising from their interventions.                      |
+| Framing                              | Keep                   | Fundamental to defining, interpreting and redefining what the design problem actually is.                                                |
+| Modal shift                          | Reconsider terminology | Potentially valuable, but ambiguous without a clear definition.                                                                          |
+| Reflective practice                  | Keep                   | Important for learning through action, reflection and reassessment.                                                                      |
+| Solution-led goal analysis           | Keep, refine           | Captures how possible solutions can inform the identification of goals and requirements.                                                 |
+| Wicked problems                      | Reposition             | This describes a characteristic of design problems rather than a designerly capability.                                                  |
 
 Let's look at the overlaps and distinctions more closely.
 
@@ -425,16 +425,16 @@ This gives you a good theoretical justification for combining the two perspectiv
 
 I would suggest working with the following eight designerly capabilities or approaches:
 
-|Proposed category|Designerly concept|What it means in practice|
-|---|---|---|
-|Reasoning|Abductive reasoning|Imagining plausible explanations, possibilities and solutions.|
-|Understanding|Contextualised meaning-making|Interpreting situations, experiences and relationships within their context.|
-|Problem construction|Framing and reframing|Constructing, questioning and changing interpretations of a problem.|
-|Problem construction|Co-evolution of problem and solution|Developing an understanding of the problem alongside possible responses.|
-|Interaction|Dialogue with the situation|Responding to feedback, surprises and consequences of design actions.|
-|Reflection|Reflective practice|Reflecting on assumptions, actions and decisions during and after designing.|
-|Exploration|Multimodal reasoning|Moving between verbal, visual, spatial, material and other modes of representation.|
-|Goal orientation|Solution-led goal analysis|Using possible solutions to discover, refine and reconsider goals.|
+| Proposed category    | Designerly concept                   | What it means in practice                                                           |
+| -------------------- | ------------------------------------ | ----------------------------------------------------------------------------------- |
+| Reasoning            | Abductive reasoning                  | Imagining plausible explanations, possibilities and solutions.                      |
+| Understanding        | Contextualised meaning-making        | Interpreting situations, experiences and relationships within their context.        |
+| Problem construction | Framing and reframing                | Constructing, questioning and changing interpretations of a problem.                |
+| Problem construction | Co-evolution of problem and solution | Developing an understanding of the problem alongside possible responses.            |
+| Interaction          | Dialogue with the situation          | Responding to feedback, surprises and consequences of design actions.               |
+| Reflection           | Reflective practice                  | Reflecting on assumptions, actions and decisions during and after designing.        |
+| Exploration          | Multimodal reasoning                 | Moving between verbal, visual, spatial, material and other modes of representation. |
+| Goal orientation     | Solution-led goal analysis           | Using possible solutions to discover, refine and reconsider goals.                  |
 
 I have deliberately changed modal shift to multimodal reasoning, pending confirmation that this matches your intended meaning.
 
@@ -468,17 +468,17 @@ I would not force each designerly concept into exactly one phase. Several should
 
 Here is my proposed mapping.
 
-|Designerly concept|Explore and empathize|Synthesize and re-frame|Generate ideas|Prototype and test|
-|---|---|---|---|---|
-|Abductive reasoning|●|●|●|●|
-|Contextualised meaning-making|●|●||●|
-|Framing and reframing|●|●|●|●|
-|Co-evolution of problem and solution||●|●|●|
-|Dialogue with the situation|||●|●|
-|Reflective practice|●|●|●|●|
-|Multimodal reasoning|●|●|●|●|
-|Solution-led goal analysis||●|●|●|
-|Divergent and convergent thinking|●|●|●|●|
+| Designerly concept                   | Explore and empathize | Synthesize and re-frame | Generate ideas | Prototype and test |
+| ------------------------------------ | --------------------- | ----------------------- | -------------- | ------------------ |
+| Abductive reasoning                  | ●                     | ●                       | ●              | ●                  |
+| Contextualised meaning-making        | ●                     | ●                       |                | ●                  |
+| Framing and reframing                | ●                     | ●                       | ●              | ●                  |
+| Co-evolution of problem and solution |                       | ●                       | ●              | ●                  |
+| Dialogue with the situation          |                       |                         | ●              | ●                  |
+| Reflective practice                  | ●                     | ●                       | ●              | ●                  |
+| Multimodal reasoning                 | ●                     | ●                       | ●              | ●                  |
+| Solution-led goal analysis           |                       | ●                       | ●              | ●                  |
+| Divergent and convergent thinking    | ●                     | ●                       | ●              | ●                  |
 
 The dots indicate relevance, not necessarily equal importance.
 
@@ -726,3 +726,803 @@ How can designerly ways of knowing and acting provide a theoretical foundation f
 My strongest recommendation: Use Laursen and Haase's six methodological approaches as your starting point, supplement them with abductive reasoning and contextualised thinking, and treat wicked problems as the overarching problem context. Add divergent/convergent and integrative thinking if they are relevant to the mechanics you intend to investigate.
 
 This gives you a coherent theoretical foundation without creating an unnecessarily large collection of overlapping concepts.
+
+---
+```
+how would i identify holes in design thinking where there is open potential for employing design games?
+```
+
+I would approach this by conducting a gap analysis between the requirements of designerly thinking and the support provided by conventional design thinking methods.
+
+I think this is potentially the most important step in your research. Rather than starting with the assumption that design games can be applied throughout the four design thinking phases, you want to establish:
+
+1. What does each phase require participants to do?
+    
+2. Which designerly capabilities are necessary to achieve these activities?
+    
+3. How are these capabilities currently supported by conventional design thinking methods and tools?
+    
+4. Where are there shortcomings, limitations or underdeveloped areas?
+    
+5. Where could design games offer an additional methodological contribution?
+    
+
+The key is that you should not simply identify phases where design games are absent. You should identify specific design activities or designerly capabilities that are insufficiently supported by existing methods, and where game mechanics could provide an alternative or complementary approach.
+
+Here is how I would do it.
+
+# 1. Distinguish three types of gaps
+
+I would begin by distinguishing three different types of methodological gaps. They can provide the analytical foundation for your research.
+
+Gap type 1
+
+Capability gaps
+
+Are there designerly capabilities that are important to a particular design thinking phase but are not sufficiently supported by commonly used methods?
+
+Example: Participants are expected to reframe a problem, but the methods primarily help them collect and organise information rather than challenge their assumptions.
+
+Gap type 2
+
+Methodological gaps
+
+Are there activities that existing design thinking methods struggle to facilitate?
+
+Example: Multidisciplinary participants need to negotiate different interpretations of a problem, but conventional brainstorming techniques provide limited structure for negotiating conflicting perspectives.
+
+Gap type 3
+
+Interaction and engagement gaps
+
+Are there opportunities for more active, collaborative, experiential or participatory ways of engaging with design activities?
+
+Example: Participants discuss hypothetical scenarios but do not actively experience the consequences of their decisions or interact with alternative perspectives.
+
+These three types of gaps are particularly useful because they connect directly to different properties of design games:
+
+- Cognitive stimulation.
+    
+- Structured interaction.
+    
+- Experiential engagement.
+    
+
+Importantly, a gap in one of these areas does not automatically mean a design game is the appropriate solution. It identifies an opportunity worth investigating.
+
+# 2. Analyse each design thinking phase systematically
+
+I would use your four phases as the analytical structure and investigate them individually.
+
+The important thing is to look beyond the phase descriptions and break them down into their constituent activities.
+
+For example:
+
+## Phase 1: Explore and empathize
+
+Intended activities:
+
+- Understanding users and stakeholders.
+    
+- Exploring contexts and situations.
+    
+- Gathering experiences and perspectives.
+    
+- Identifying needs, tensions and contradictions.
+    
+- Developing an initial understanding of the problem space.
+    
+
+Designerly capabilities involved:
+
+- Contextualised meaning-making.
+    
+- Abductive reasoning.
+    
+- Reflective practice.
+    
+- Multimodal reasoning.
+    
+
+Potential gaps to investigate:
+
+|Potential gap|Why it matters|Potential for design games|
+|---|---|---|
+|Limited perspective diversity|Participants may rely on their own assumptions.|Role-playing, perspective cards|
+|Superficial empathy|Participants describe users without engaging with their situations.|Scenario simulation, experiential mechanics|
+|Fragmented contextual understanding|Information is collected but relationships between contextual factors remain unclear.|Context mapping, information combination|
+|Limited engagement with ambiguity|Participants may prematurely settle on one interpretation.|Uncertainty mechanics, competing interpretations|
+
+Notice that these are hypotheses to investigate, not established shortcomings of all design thinking methods.
+
+## Phase 2: Synthesize and re-frame
+
+Intended activities:
+
+- Identifying patterns and relationships.
+    
+- Interpreting collected information.
+    
+- Developing insights.
+    
+- Challenging assumptions.
+    
+- Defining and redefining the problem.
+    
+
+Designerly capabilities involved:
+
+- Framing and reframing.
+    
+- Co-evolution of problem and solution.
+    
+- Abductive reasoning.
+    
+- Solution-led goal analysis.
+    
+- Reflective practice.
+    
+
+Potential gaps to investigate:
+
+|Potential gap|Why it matters|Potential for design games|
+|---|---|---|
+|Premature convergence|Teams settle on one problem definition too quickly.|Alternative framing challenges|
+|Dominant interpretations|One participant's interpretation can dominate.|Role-based negotiation|
+|Limited reframing|Teams reorganise information without fundamentally questioning the problem.|Constraint introduction, perspective shifts|
+|Difficulties handling conflicting insights|Contradictory findings are discarded rather than explored.|Conflict and negotiation mechanics|
+
+I would pay particular attention to this phase. Framing is central to designerly thinking, but it can be difficult to operationalise in a workshop.
+
+## Phase 3: Generate ideas multidisciplinary
+
+Intended activities:
+
+- Generating alternative solutions.
+    
+- Combining ideas and perspectives.
+    
+- Exploring possibilities.
+    
+- Challenging existing assumptions.
+    
+- Developing and selecting concepts.
+    
+
+Designerly capabilities involved:
+
+- Abductive reasoning.
+    
+- Divergent and convergent thinking.
+    
+- Multimodal reasoning.
+    
+- Integrative thinking.
+    
+- Co-evolution of problem and solution.
+    
+
+Potential gaps to investigate:
+
+|Potential gap|Why it matters|Potential for design games|
+|---|---|---|
+|Unequal participation|Some voices dominate the ideation process.|Turn-taking, role allocation|
+|Conventional thinking patterns|Participants reproduce familiar solutions.|Random stimuli, constraints|
+|Disconnected disciplinary knowledge|Contributions remain isolated.|Combination and resource-sharing mechanics|
+|Premature evaluation|Ideas are rejected before being explored.|Deferred evaluation, protected idea-generation rounds|
+
+## Phase 4: Iterative prototyping and testing
+
+Intended activities:
+
+- Externalising concepts.
+    
+- Making ideas tangible.
+    
+- Experimenting with possible solutions.
+    
+- Collecting feedback.
+    
+- Learning from unexpected outcomes.
+    
+- Iterating on solutions and problem interpretations.
+    
+
+Designerly capabilities involved:
+
+- Dialogue with the situation.
+    
+- Reflective practice.
+    
+- Co-evolution of problem and solution.
+    
+- Abductive reasoning.
+    
+- Multimodal reasoning.
+    
+
+Potential gaps to investigate:
+
+|Potential gap|Why it matters|Potential for design games|
+|---|---|---|
+|Limited exploration of consequences|Prototypes may be tested only against predetermined criteria.|Scenario simulation|
+|Passive feedback|Participants provide opinions rather than actively engaging with alternatives.|Role-play, experiential testing|
+|Limited reflection|Feedback is collected without systematically learning from it.|Reflection rounds, learning mechanics|
+|Narrow testing scenarios|Prototypes are evaluated under a limited set of conditions.|Event cards, changing constraints|
+
+# 3. How to establish whether these are actual gaps: a literature-based analysis
+
+The examples above are useful starting hypotheses. But to make this academically defensible, I would conduct a structured literature analysis.
+
+I suggest a relatively manageable approach: a comparative analysis of design thinking activities, conventional methods and design game mechanics.
+
+### Step 1: Identify the methods currently used in each phase
+
+Don't analyse design thinking only at the abstract level. Identify the actual methods and tools used to implement it.
+
+For example:
+
+|Phase|Conventional methods and tools|
+|---|---|
+|Explore and empathize|Interviews, observations, personas, empathy maps, stakeholder maps, journey maps|
+|Synthesize and re-frame|Affinity diagrams, clustering, insight statements, problem trees, How Might We questions|
+|Generate ideas|Brainstorming, brainwriting, SCAMPER, mind mapping, sketching, concept combination|
+|Prototype and test|Paper prototypes, role-play, storyboards, mock-ups, user testing, feedback sessions|
+
+Then examine the methodological properties of each tool.
+
+For example, brainstorming is generally designed to facilitate idea generation. But does it also facilitate:
+
+- Equal participation?
+    
+- Combining different disciplinary knowledge?
+    
+- Challenging assumptions?
+    
+- Exploring contradictory perspectives?
+    
+- Reflecting on the assumptions behind ideas?
+    
+
+You can examine these questions without assuming that brainstorming is inherently deficient.
+
+### Step 2: Evaluate the methods against designerly capabilities
+
+This is where your original list becomes particularly useful.
+
+I would create a matrix in which you assess whether a conventional method explicitly supports, indirectly supports or does not explicitly address a particular capability.
+
+Here is an illustrative example:
+
+|Method|Abduction|Framing|Reflection|Multimodal reasoning|Co-evolution|
+|---|---|---|---|---|---|
+|Interviews|Indirect|Indirect|Limited|Limited|Limited|
+|Empathy mapping|Indirect|Indirect|Limited|Yes|Limited|
+|Affinity mapping|Indirect|Yes|Indirect|Yes|Limited|
+|Brainstorming|Yes|Limited|Limited|Yes|Yes|
+|Role-playing|Yes|Yes|Yes|Yes|Yes|
+|Prototyping|Yes|Yes|Yes|Yes|Yes|
+
+Illustrative coding only, not a result of a systematic evaluation.
+
+I would use three levels of assessment:
+
+- Explicitly supported: The method is deliberately structured to facilitate the capability.
+    
+- Potentially supported: The capability may emerge, but is not a central or explicit objective.
+    
+- Not explicitly addressed: The method does not appear to provide a specific mechanism for supporting it.
+    
+
+This is important: absence of explicit support does not mean a capability cannot occur.
+
+### Step 3: Look for recurring patterns
+
+Rather than identifying individual shortcomings of individual methods, look for patterns across the phases.
+
+For example, your analysis might reveal:
+
+- Many methods support information gathering, but fewer explicitly structure the negotiation of conflicting perspectives.
+    
+- Many methods support idea generation, but fewer deliberately introduce uncertainty or unexpected constraints.
+    
+- Many methods facilitate feedback collection, but fewer structure reflection on the assumptions that led to a particular solution.
+    
+- Many methods support individual creative expression, but fewer explicitly structure the integration of different disciplinary perspectives.
+    
+
+These patterns are much more interesting than simply saying that a particular phase needs more tools.
+
+They can become your identified methodological opportunities.
+
+# 4. Introduce a second comparison: what can design games offer that conventional methods do not necessarily offer?
+
+This is where I would bring in game mechanics as a separate analytical dimension.
+
+You need to establish the distinctive methodological properties of design games.
+
+I would investigate at least six:
+
+|Game property|Methodological opportunity|
+|---|---|
+|Rules and constraints|Structure otherwise open-ended design activities|
+|Roles and perspectives|Enable participants to explore different viewpoints|
+|Chance and randomness|Introduce unexpected stimuli and disrupt established thinking patterns|
+|Resources and tokens|Make abstract concepts, priorities and trade-offs tangible|
+|Interaction and negotiation|Structure social exchange and collaborative decision-making|
+|Simulation and consequences|Enable participants to explore hypothetical situations and consequences|
+
+These properties should not be confused with individual game mechanics. For instance, a role card is a mechanic or game element; perspective-taking is a possible cognitive or social effect.
+
+A particularly relevant reference here is the co.LAB framework by Jaccard et al. (2021). It examines serious game design through interconnected dimensions including context and objectives, game design, mechanics, learning design and assessment. Its authors also emphasise the need for adaptable approaches rather than a single universally applicable game design method.
+
+PubMed Central (PMC)
+
++1
+
+This gives you a useful theoretical basis for treating mechanics as methodological instruments rather than simply entertaining additions to workshops.
+
+# 5. The most useful analytical tool: a three-dimensional gap matrix
+
+I would bring everything together in one matrix.
+
+This would become the central analytical instrument of your research.
+
+It connects:
+
+1. Design thinking phases.
+    
+2. Designerly capabilities.
+    
+3. Potential contributions of design game mechanics.
+    
+
+I would add a fourth dimension: the degree to which existing methods already support the capability.
+
+Here is a simplified example:
+
+|Phase|Designerly capability|Existing methodological support|Potential game contribution|
+|---|---|---|---|
+|Explore|Contextual meaning-making|Interviews, observations, empathy maps|Scenario-based exploration|
+|Explore|Perspective-taking|Personas, stakeholder maps|Role-play and perspective cards|
+|Synthesize|Framing and reframing|Affinity mapping, HMW questions|Reframing challenges|
+|Synthesize|Handling ambiguity|Open discussion, clustering|Competing interpretations, uncertainty|
+|Generate|Abductive reasoning|Brainstorming, SCAMPER|Random stimuli, combination mechanics|
+|Generate|Integrative thinking|Collaborative ideation|Resource exchange, collaborative construction|
+|Prototype|Dialogue with the situation|Testing and feedback|Simulation and consequence mechanics|
+|Prototype|Reflective practice|Retrospectives|Structured reflection rounds|
+
+You can then assess each potential opportunity against three questions:
+
+- Is the designerly capability important to the phase?
+    
+- Is it insufficiently or inconsistently supported by existing methods?
+    
+- Does a game mechanic offer a plausible additional way to support it?
+    
+
+How to interpret the results
+
+High potential
+
+Important capability, limited existing support, strong potential for a game-based intervention.
+
+Investigate
+
+Existing support is present, but game mechanics might offer a different or complementary experience.
+
+Low potential
+
+Existing methods already support the capability effectively, with no evident additional contribution from games.
+
+These are analytical judgements, not objective measurements. You should establish the criteria before applying them.
+
+# 6. A research methodology I would recommend
+
+I would structure this as four consecutive research activities.
+
+1. Literature review: Design thinking and designerly capabilities
+    
+    Establish the theoretical requirements of the four phases. Identify the capabilities and activities associated with each phase.
+    
+    Output: A phase-capability framework.
+    
+2. Method analysis: Existing design thinking tools
+    
+    Collect and categorise established design thinking methods. Analyse which designerly capabilities they explicitly support and how they do so.
+    
+    Output: A matrix of existing methodological support.
+    
+3. Design game analysis: Game mechanics and their properties
+    
+    Review existing design games and identify their mechanics, interaction structures and intended contributions. Look beyond games explicitly labelled as design thinking games.
+    
+    Output: A catalogue of game mechanics and their potential methodological contributions.
+    
+4. Comparative gap analysis
+    
+    Compare the requirements, existing methodological support and potential game contributions. Identify and prioritise opportunities.
+    
+    Output: A framework mapping designerly capabilities to potential design game mechanics across the four phases.
+    
+
+You could subsequently validate the identified opportunities through expert interviews or workshops with design thinking facilitators and design game practitioners.
+
+One useful research consideration: don't only look at design games as a solution to shortcomings. Some games may provide a different experience even when a conventional method already achieves its intended objective. That difference could be in participation, accessibility, experiential learning or the quality of interaction.
+
+There is also a useful distinction between the potential of a mechanic and its empirically demonstrated effectiveness. Your literature analysis can establish the former; testing is needed for the latter.
+
+# 7. Where I would look particularly closely
+
+Based on your theoretical framework, I would investigate these five areas as initial research hypotheses:
+
+1. Perspective negotiation
+
+How can participants actively negotiate different interpretations, interests and disciplinary perspectives rather than simply collect them?
+
+Relevant capabilities: contextual meaning-making, framing, integrative thinking.
+
+2. Productive uncertainty
+
+How can participants be encouraged to work with ambiguity, unexpected information and changing constraints rather than prematurely converging?
+
+Relevant capabilities: abduction, framing, divergent thinking.
+
+3. Externalising and combining knowledge
+
+How can abstract knowledge and different perspectives be made tangible and combined through shared activities?
+
+Relevant capabilities: multimodal reasoning, contextual meaning-making, integrative thinking.
+
+4. Exploring consequences
+
+How can participants experience the potential consequences of decisions before committing to a particular solution?
+
+Relevant capabilities: dialogue with the situation, abductive reasoning, co-evolution.
+
+5. Making reflection and learning explicit
+
+How can reflection become a structured and integrated part of the design process rather than something that happens informally?
+
+Relevant capabilities: reflective practice, dialogue with the situation.
+
+These are the areas I would investigate first, not conclusions about where design thinking is deficient.
+
+# 8. The academic positioning: what is your actual research contribution?
+
+I think there is a potentially interesting distinction to make in your thesis.
+
+A lot of design thinking research focuses on the design process and its methods. Design game research often focuses on the design, application and evaluation of particular games.
+
+Your research could connect these two perspectives through designerly thinking.
+
+The contribution would not simply be another collection of design games for design thinking workshops.
+
+It would be a theoretically grounded framework for identifying where and how game mechanics can support designerly capabilities within design thinking processes.
+
+I would formulate the central research question as:
+
+How can designerly capabilities inform the identification and application of design game mechanics to support design thinking processes?
+
+And three subsidiary questions:
+
+1. Which designerly capabilities underpin the activities of the different design thinking phases?
+    
+2. To what extent are these capabilities supported by existing design thinking methods and tools?
+    
+3. Which design game mechanics offer opportunities to support capabilities that are insufficiently addressed or could benefit from alternative forms of engagement?
+    
+
+## One final recommendation
+
+I would be careful not to start your research by looking for gaps in design thinking itself. That can lead you to manufacture shortcomings simply to justify introducing games.
+
+Instead, look for unmet methodological needs.
+
+A design thinking phase might already have very good methods for achieving its intended outcomes, but those methods might not adequately support a particular designerly capability, participant constellation or interaction requirement.
+
+That is a much more defensible starting point.
+
+Your eventual argument becomes:
+
+> Design thinking provides a process structure, designerly thinking provides the theoretical understanding of the cognitive and methodological capabilities required, and design game mechanics offer additional ways of facilitating these capabilities through structured interaction and experiential engagement.
+
+I think this is a strong and coherent foundation for your research.
+
+A particularly useful next step would be to construct a detailed coding matrix for your literature review, with the four phases, designerly capabilities, existing methods, identified limitations and potential game mechanics as its columns. This would let you systematically identify and justify your research opportunities rather than relying on intuitive assumptions.
+
+### Further literature worth examining
+
+- [Laursen & Haase – The Shortcomings of Design Thinking when Compared to Designerly Thinking](https://scholar.google.com/scholar?q=The+Shortcomings+of+Design+Thinking+when+Compared+to+Designerly+Thinking&utm_source=chatgpt.com) 
+    
+- [Jaccard et al. (2021) – The co.LAB Generic Framework for Collaborative Design of Serious Games](https://games.jmir.org/2021/3/e28674?utm_source=chatgpt.com) 
+    
+- [Imagining Inclusive Technological Futures through Participatory Board Game Design](https://doi.org/10.1080/14606925.2024.2304409?utm_source=chatgpt.com) 
+    
+- [Identifying Key Principles and Commonalities in Digital Serious Game Design Frameworks (2025)](https://games.jmir.org/2025/1/e54075?utm_source=chatgpt.com) 
+    
+
+These give you starting points for the designerly, participatory and game-design sides of the argument.
+
+https://chatgpt.com/s/t_6b16d451566c81919380d40b8b3d0968 
+
+---
+
+Additional enquiry about mapping of the clusters:
+
+# Mapping designerly concepts to the four design thinking clusters
+
+The key is to distinguish between where a designerly concept primarily operates and where it has a secondary contribution.
+
+I would use the following mapping principle:
+
+- Primary mapping: The cluster in which the concept plays its most defining or characteristic role.
+    
+- Secondary mapping: A cluster in which the concept also contributes meaningfully, but where it is not its principal function.
+    
+- No mapping: A concept does not need to be assigned to every cluster simply because it can theoretically occur throughout the design process.
+    
+
+One important theoretical consideration: your four clusters describe activities in a design thinking process, whereas the nine designerly concepts describe ways of thinking, knowing, interpreting and acting. They are therefore not mutually exclusive or necessarily sequential. This is precisely why multiple mappings make sense.
+
+## 1. Overview: primary and secondary mappings
+
+|Designerly concept|Primary cluster|Secondary cluster(s)|
+|---|---|---|
+|Abduction|(3) Generate ideas multidisciplinary|(1) Explore and empathize; (2) Synthesize and redefine; (4) Iterative prototyping and testing|
+|Co-evolution of problem and solution|(2) Synthesize and redefine|(3) Generate ideas; (4) Iterative prototyping and testing|
+|Contextual meaning making|(1) Explore and empathize|(2) Synthesize and redefine; (4) Iterative prototyping and testing|
+|Dialogue with the situation|(4) Iterative prototyping and testing|(1) Explore and empathize; (2) Synthesize and redefine; (3) Generate ideas|
+|Framing|(2) Synthesize and redefine|(1) Explore and empathize; (3) Generate ideas|
+|Modal shift|(3) Generate ideas multidisciplinary|(1) Explore and empathize; (2) Synthesize and redefine; (4) Iterative prototyping and testing|
+|Reflective practice|(4) Iterative prototyping and testing|(1) Explore and empathize; (2) Synthesize and redefine; (3) Generate ideas|
+|Solution-led goal analysis|(3) Generate ideas multidisciplinary|(2) Synthesize and redefine; (4) Iterative prototyping and testing|
+|Wicked problems|(2) Synthesize and redefine|(1) Explore and empathize; (3) Generate ideas; (4) Iterative prototyping and testing|
+
+## 2. Detailed mapping and rationale
+
+### (1) Abduction
+
+Primary: Cluster 3
+
+Primary: (3) Generate ideas multidisciplinary
+
+Abductive thinking involves generating plausible explanations, hypotheses or possible solutions when faced with incomplete information. Unlike deduction or induction, it involves moving beyond what is already known to imagine what could be. This makes it particularly characteristic of idea generation, where designers explore possible solutions that have not yet been established.
+
+Secondary mappings:
+
+- (1) Explore and empathize: Abduction helps designers interpret incomplete observations about people, their behaviours and their contexts. For example, designers may infer possible underlying needs from observed behaviours.
+    
+- (2) Synthesize and redefine: Abduction supports the development of new interpretations of research findings and the formulation of alternative problem definitions.
+    
+- (4) Iterative prototyping and testing: Designers use abductive reasoning to interpret unexpected prototype outcomes and formulate new hypotheses about how a solution might be improved.
+    
+
+### (2) Co-evolution of problem and solution
+
+Primary: Cluster 2
+
+Primary: (2) Synthesize and redefine the problem
+
+Co-evolution describes the iterative development of problem understanding and solution ideas, whereby insights into potential solutions influence how the problem itself is understood, and vice versa.
+
+Its primary mapping is synthesis and problem redefinition because this cluster is where designers move beyond the initial understanding of a problem and construct a more meaningful, actionable problem definition. Importantly, this definition is not simply derived from research findings; it can also emerge through consideration of possible solutions.
+
+Secondary mappings:
+
+- (3) Generate ideas: Generating potential solutions can change how designers understand the problem, revealing previously overlooked opportunities or alternative problem interpretations.
+    
+- (4) Iterative prototyping and testing: Testing potential solutions can expose new aspects of the problem, prompting designers to revisit and redefine the original challenge.
+    
+
+### (3) Contextual meaning making
+
+Primary: Cluster 1
+
+Primary: (1) Explore and empathize with the problem, the context and the people
+
+Contextual meaning making refers to understanding phenomena through their specific social, cultural, organisational and situational contexts. Rather than interpreting observations in isolation, designers construct meaning by considering the circumstances in which people's experiences and behaviours occur.
+
+This is most central to the exploration cluster because designers initially need to develop a rich understanding of the people, environment and broader circumstances surrounding the design challenge.
+
+Secondary mappings:
+
+- (2) Synthesize and redefine: Contextual insights are interpreted and synthesised to identify underlying patterns, relationships and meaningful problem definitions.
+    
+- (4) Iterative prototyping and testing: Prototypes and proposed solutions need to be interpreted in the contexts in which they will be used. Testing helps reveal whether the meaning and value attributed to a solution hold in practice.
+    
+
+### (4) Dialogue with the situation
+
+Primary: Cluster 4
+
+Primary: (4) Iterative prototyping and testing
+
+Dialogue with the situation, associated particularly with Schön's account of reflective practice, describes the reciprocal interaction between a designer and the emerging design situation. Designers act, observe the consequences of their actions, interpret the situation's response and adjust their subsequent actions.
+
+This is particularly characteristic of prototyping and testing. A prototype is not merely an artefact for validating an already established idea; it becomes a means through which designers interact with the situation, discover unexpected consequences and learn what to do next.
+
+Secondary mappings:
+
+- (1) Explore and empathize: Initial interactions with people and their environments can also be understood as a dialogue with the situation, as observations and encounters shape subsequent understanding.
+    
+- (2) Synthesize and redefine: The situation's responses can challenge initial assumptions and lead designers to reconsider the problem definition.
+    
+- (3) Generate ideas: Designers can respond to emerging insights and unexpected findings by developing new ideas and alternative solutions.
+    
+
+### (5) Framing
+
+Primary: Cluster 2
+
+Primary: (2) Synthesize and redefine the problem
+
+Framing concerns the way designers construct, interpret and define a design problem. It determines which aspects of a situation are considered relevant, what is treated as problematic and which possibilities are opened up for intervention.
+
+Its primary mapping is problem synthesis and redefinition because this cluster explicitly involves moving from broad contextual understanding towards a more focused and actionable interpretation of the design challenge.
+
+Secondary mappings:
+
+- (1) Explore and empathize: Designers already employ preliminary frames when deciding what to observe, whose perspectives to consider and which aspects of the context to investigate. Initial exploration can therefore influence subsequent framing.
+    
+- (3) Generate ideas: Different frames open up different solution spaces. Reframing a problem can fundamentally change the types of ideas designers generate.
+    
+
+### (6) Modal shift
+
+Primary: Cluster 3
+
+Primary: (3) Generate ideas multidisciplinary
+
+Modal shift refers to moving between different modes of representation, expression or thinking. In design, this can involve moving between verbal, visual, spatial, material or other forms of representation.
+
+Its primary mapping is idea generation because shifting between modes allows designers to explore possibilities from different perspectives and externalise ideas in different forms. For example, translating an abstract idea into a sketch, diagram or physical representation can reveal new possibilities that were not apparent through verbal reasoning alone.
+
+Secondary mappings:
+
+- (1) Explore and empathize: Different modes of representation can help designers capture and communicate contextual observations, experiences and people's needs.
+    
+- (2) Synthesize and redefine: Translating research insights into visual maps, diagrams or other representations can reveal relationships and patterns that support synthesis and problem reframing.
+    
+- (4) Iterative prototyping and testing: Moving between sketches, models, mock-ups and functional prototypes allows designers to explore and evaluate different levels of solution maturity.
+    
+
+### (7) Reflective practice
+
+Primary: Cluster 4
+
+Primary: (4) Iterative prototyping and testing
+
+Reflective practice concerns the designer's capacity to critically examine their own actions, assumptions, decisions and experiences. It includes reflecting during action and reflecting on action, allowing designers to learn from what happens throughout the design process.
+
+Its primary mapping is iterative prototyping and testing because this cluster explicitly involves learning through action, evaluating outcomes and adjusting subsequent design decisions. Reflection enables designers to make sense of test results, recognise shortcomings and improve their proposed solutions.
+
+Secondary mappings:
+
+- (1) Explore and empathize: Reflection allows designers to question their own assumptions, biases and interpretations when engaging with people and their contexts.
+    
+- (2) Synthesize and redefine: Reflecting on research findings and initial interpretations helps designers recognise incomplete or misleading problem definitions and reconsider their framing.
+    
+- (3) Generate ideas: Reflection during ideation enables designers to critically assess emerging ideas, challenge habitual approaches and explore alternative directions.
+    
+
+### (8) Solution-led goal analysis
+
+Primary: Cluster 3
+
+Primary: (3) Generate ideas multidisciplinary
+
+Solution-led goal analysis describes an approach in which designers use potential solutions as a starting point for understanding and exploring the goals that could be achieved. Rather than defining all goals before considering solutions, designers investigate what different solution possibilities could make achievable.
+
+Its primary mapping is idea generation because the exploration of possible solutions provides the basis for identifying new goals, opportunities and desired outcomes. This is particularly relevant to design because solutions can reveal possibilities that were not apparent when initially defining the problem.
+
+Secondary mappings:
+
+- (2) Synthesize and redefine: Considering the goals enabled by possible solutions can lead designers to reconsider the original problem and redefine what should actually be achieved.
+    
+- (4) Iterative prototyping and testing: Prototypes allow designers to examine whether a proposed solution can achieve its intended goals and whether these goals should be adjusted in response to what is learned.
+    
+
+### (9) Wicked problems
+
+Primary: Cluster 2
+
+Primary: (2) Synthesize and redefine the problem
+
+Wicked problems are characterised by complexity, interconnectedness, conflicting stakeholder perspectives and the absence of definitive problem formulations or solutions. Their definition is inherently difficult because understanding what the problem actually is requires interpretation and negotiation.
+
+Their primary mapping is problem synthesis and redefinition because this cluster explicitly involves moving from an initially broad and ambiguous challenge towards a meaningful problem formulation. In wicked problems, this is particularly important because the problem cannot simply be treated as given; it needs to be actively constructed and continuously reconsidered.
+
+Secondary mappings:
+
+- (1) Explore and empathize: Understanding wicked problems requires exploring multiple stakeholder perspectives, contextual relationships and potentially conflicting needs.
+    
+- (3) Generate ideas: Exploring different possible solutions helps reveal alternative interpretations of the problem and potential ways of addressing its complexity.
+    
+- (4) Iterative prototyping and testing: Because wicked problems rarely have definitive solutions, interventions need to be explored, tested and adjusted iteratively. Testing can also reveal previously unrecognised dimensions of the problem.
+    
+
+## 3. Consolidated mapping matrix
+
+For a more analytical overview, the following matrix shows the complete mapping. It can also help identify which concepts are particularly characteristic of each cluster.
+
+● Primary mapping · ○ Secondary mapping
+
+|Designerly concept|(1) Explore|(2) Synthesize|(3) Generate|(4) Prototype|
+|---|---|---|---|---|
+|Abduction|○|○|●|○|
+|Co-evolution of problem and solution|–|●|○|○|
+|Contextual meaning making|●|○|–|○|
+|Dialogue with the situation|○|○|○|●|
+|Framing|○|●|○|–|
+|Modal shift|○|○|●|○|
+|Reflective practice|○|○|○|●|
+|Solution-led goal analysis|–|○|●|○|
+|Wicked problems|○|●|○|○|
+
+## 4. Why these primary mappings make conceptual sense
+
+There are a few important distinctions worth preserving in your theoretical framework.
+
+Cluster 1 – Exploration is primarily about developing understanding.
+
+Contextual meaning making is the most characteristic concept here because it describes how designers develop an understanding of people and their circumstances. Abduction and framing also contribute, but their more defining roles emerge when designers begin interpreting and transforming that understanding.
+
+Cluster 2 – Synthesis is primarily about constructing the problem.
+
+Framing, co-evolution and wicked problems are particularly relevant here. All three challenge the assumption that a design problem is given and can simply be identified through research. Instead, the problem definition is actively constructed, interpreted and revised.
+
+Cluster 3 – Ideation is primarily about exploring possibilities.
+
+Abduction, modal shift and solution-led goal analysis are especially relevant. They describe different but complementary mechanisms through which designers move beyond existing knowledge, explore possibilities and develop novel directions.
+
+Cluster 4 – Prototyping is primarily about learning through interaction.
+
+Dialogue with the situation and reflective practice are particularly characteristic here. Both emphasise that design knowledge develops through action, observation and reflection rather than solely through prior analysis. Prototyping and testing make this process tangible.
+
+## 5. Two conceptual distinctions I would preserve
+
+There are two overlaps that are worth explaining explicitly in your research.
+
+1. Dialogue with the situation vs. reflective practice
+
+Although both are primarily mapped to Cluster 4, they describe different aspects of designerly practice:
+
+- Dialogue with the situation describes the interactional process: designers act, the situation responds, and designers react to that response.
+    
+- Reflective practice describes the cognitive process: designers critically examine their actions, assumptions and interpretations.
+    
+
+In other words, dialogue describes how designers interact with a situation, while reflection describes how they learn from that interaction.
+
+2. Abduction vs. solution-led goal analysis
+
+Both are primarily mapped to Cluster 3, but they should not be treated as synonymous:
+
+- Abduction describes a mode of reasoning through which designers generate plausible explanations or possibilities.
+    
+- Solution-led goal analysis describes an approach to reasoning about goals in which potential solutions help reveal what could or should be achieved.
+    
+
+Abduction is therefore a broader reasoning capability, whereas solution-led goal analysis is a more specific approach to exploring goals through potential solutions.
+
+## 6. My recommendation for your conceptual framework
+
+I would retain the nine concepts as distinct concepts rather than merging them into the four clusters. The clusters describe the activities and objectives of design thinking, whereas the concepts explain the designerly ways of thinking and acting that enable those activities.
+
+One further nuance: I would describe the primary mappings as analytical or conceptual assignments, not exclusive relationships. For example, abduction is not restricted to ideation, and reflective practice is not restricted to prototyping. Their primary mappings simply indicate where their theoretical contribution is most distinctive within your four-cluster structure.
+
+This gives you a defensible conceptual argument:
+
+- The four clusters describe what designers predominantly do.
+    
+- The designerly concepts describe how designers think, interpret, reason and learn while doing it.
+    
+- Primary mappings establish the strongest conceptual relationship.
+    
+- Secondary mappings acknowledge the interconnected and iterative nature of design thinking.
+    
+
+That distinction should help prevent the framework from becoming a rigid, linear allocation of capabilities to design stages. 
+
+https://chatgpt.com/s/t_6b18325883a48191aa22a2a68a09836c 

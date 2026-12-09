@@ -5,3 +5,11 @@ Designerly thinking as creation of meaning (Krippendorff, 2006)
 [[nhuShortcomingsDesignThinking2019]]
 Paradigms of designerly thinking:
 - **Contextual meaning making** as main value associated with _designerly thinking_ or "truth criterion". "Primary goal is to create new artefacts that make sense in the context for which they are intended. Solution is measured based on the value it contributes to the context" [p.11].
+
+---
+Sounds like an overarching concept as well. 
+I'd see it most within: 
+- [[4  Iterative Prototyping and Testing]]
+but also plays a part in
+- [[2 Synthesize and re-frame Redefine the problem]] for working with the _aspired value_
+- [[1 Explore and empathize with the Problem, the Context and the people]] for empathizing with the context

@@ -19,3 +19,13 @@ uilding on that **abductive reasoning** was introduced as problem solving method
 
 Paradigms of designerly thinking: 
 - **Abductive reasoning** "form of reasoning associated with designery thinking. can be traced back to rittel 1973" [p.11]
+
+----
+-> For me Abduction fits most into [[3 Generate Ideas multidisciplinary]]
+The aspired value is known, a working principle is proposed, the what has to be imaged using abduction. This is within the generate ideas phase for me. 
+
+Generating plausible explanations and solution possibilities beyond what is already known. 
+
+-> [[2 Synthesize and re-frame Redefine the problem]]
+When taking abduction-2 [[dorstCoreDesignThinking2011a]] into account, it might also be present in [[2 Synthesize and re-frame Redefine the problem]]
+

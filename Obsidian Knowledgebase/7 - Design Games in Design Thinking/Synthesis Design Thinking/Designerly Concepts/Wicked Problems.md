@@ -17,3 +17,8 @@
 Problems well suited for design thinking are those which frames with useful solutions need to be evolved in some way for a solution to become apparent. _Wicked problems_ are an example of this [p.4]. 
 
 "A notable feature of design solutions is also that they are specific to the problem that they were created for" [p.5]. 
+
+---
+This is the kind of problems that _design thinking_ deals with. 
+Does not belong to a direct phase for me, but is more the context and problem kind. 
+Can be used to theoretically explain why certain mechanics might make sense opposed to a more linear analysis?
