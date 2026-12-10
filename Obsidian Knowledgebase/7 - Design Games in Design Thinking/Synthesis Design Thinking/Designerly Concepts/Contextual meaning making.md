@@ -9,7 +9,10 @@ Paradigms of designerly thinking:
 ---
 Sounds like an overarching concept as well. 
 I'd see it most within: 
-- [[4  Iterative Prototyping and Testing]]
+- [[4  Iterative Prototyping and Testing]] Value of a solution is uncovered by testing it in its context. Testing reveals whether the meaning and value from the solution hold in practice. 
 but also plays a part in
 - [[2 Synthesize and re-frame Redefine the problem]] for working with the _aspired value_
 - [[1 Explore and empathize with the Problem, the Context and the people]] for empathizing with the context
+
+I reordered it to [[1 Explore and empathize with the Problem, the Context and the people]] as its main because of the clusters general theme: 
+_"Exploration is primarily about developing understanding. Contextual Meaning Making describes how designers develop an understanding of people and their circumstances. "_

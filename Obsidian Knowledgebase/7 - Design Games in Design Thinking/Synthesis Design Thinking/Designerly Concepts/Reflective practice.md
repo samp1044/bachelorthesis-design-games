@@ -16,3 +16,7 @@ Conversation with the situation happens most strongly within [[4  Iterative Prot
 
 So another possibility would be [[2 Synthesize and re-frame Redefine the problem]]. 
 If taken literally it might also fit into [[1 Explore and empathize with the Problem, the Context and the people]] where the actual situation can be explored in a "converstation", but I see this as unrelated to the actual meaning. 
+
+-> Reflective practice is different to talking with the situation!
+Reflective practice is about the designers capacity to examine their own actions, assumptions and decisions. It includes reflection during action and reflection on action. 
+-> Would put it in [[4  Iterative Prototyping and Testing]] regardless, because the designer examines their assumptions, decisions through testing them. Evaluating outcomes, the designer adjusts design decisions. Allows designer to make sense of rest results, recognize shortcomings. 

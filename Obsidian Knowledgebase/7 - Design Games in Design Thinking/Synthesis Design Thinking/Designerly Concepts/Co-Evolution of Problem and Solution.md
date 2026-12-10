@@ -10,5 +10,7 @@ Methodological approaches:
 This might be an overarching concept. 
 I'd see it most in
 -> [[2 Synthesize and re-frame Redefine the problem]]
+Designers build an understanding of the problem and move beyond their initial understanding. 
+
 but also in
 -> [[4  Iterative Prototyping and Testing]] because "understanding of the problem changes through engagement with possible solutions"

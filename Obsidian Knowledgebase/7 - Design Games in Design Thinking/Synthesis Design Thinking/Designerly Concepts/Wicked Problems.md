@@ -22,3 +22,11 @@ Problems well suited for design thinking are those which frames with useful solu
 This is the kind of problems that _design thinking_ deals with. 
 Does not belong to a direct phase for me, but is more the context and problem kind. 
 Can be used to theoretically explain why certain mechanics might make sense opposed to a more linear analysis?
+
+The AI says: 
+_Cluster 2 - Synthesis is primarily about constructing the problem. ... Wicked problems are particulary relevant here. ... challenge the assumption that a design problem is given"_ or linearily solveable. Or that a correct solution even exists (my own 2 cents)
+-> [[2 Synthesize and re-frame Redefine the problem]]
+
+But also touches
+[[1 Explore and empathize with the Problem, the Context and the people]] - Explore multiple stakeholder perspectives and potentially conflicting needs
+[[4  Iterative Prototyping and Testing]] - Testing can reveal previously unrecognized dimensions of the problem

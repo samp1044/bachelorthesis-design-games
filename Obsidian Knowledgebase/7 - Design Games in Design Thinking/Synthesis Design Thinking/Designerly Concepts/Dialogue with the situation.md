@@ -9,6 +9,9 @@ Methodological approaches:
 
 ---
 I'd see that mostly in
-- [[4  Iterative Prototyping and Testing]]
+- [[4  Iterative Prototyping and Testing]] Prototypes make tacit-knowledge explicit and tests it in the real context. The attempt to change the situation, creates understanding and talks-back to the designer. 
+  
+  In contrast to [[Reflective practice]]: Here the designer acts, the situation responds, and the designer reacts to that response.
+  
 could also be in
-- [[2 Synthesize and re-frame Redefine the problem]]
+- [[2 Synthesize and re-frame Redefine the problem]] The situation's responses challenges initial assumptions, letting designers reconsider the problem definition. 
